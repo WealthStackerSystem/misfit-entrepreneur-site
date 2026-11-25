@@ -32,6 +32,29 @@
   to = "/partner.html"
   status = 301
 
+# ---- Advertiser links ----------------------------------------------
+# 302 rather than 301 so the destination stays changeable. A 301 gets
+# cached by browsers indefinitely, which would strand anyone who clicked
+# once if the ref code or the offer URL ever changes.
+
+[[redirects]]
+  from = "/salesdrive"
+  to = "https://salesdrive.info/free-trial-request/ref/misfit/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/Salesdrive"
+  to = "https://salesdrive.info/free-trial-request/ref/misfit/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/SalesDrive"
+  to = "https://salesdrive.info/free-trial-request/ref/misfit/"
+  status = 302
+  force = true
+
 [[headers]]
   for = "/partner*"
   [headers.values]
