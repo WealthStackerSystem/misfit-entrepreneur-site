@@ -32,6 +32,11 @@
   to = "/partner.html"
   status = 301
 
+[[redirects]]
+  from = "/book-dave"
+  to = "/book-dave.html"
+  status = 301
+
 # ---- Advertiser links ----------------------------------------------
 # 302 rather than 301 so the destination stays changeable. A 301 gets
 # cached by browsers indefinitely, which would strand anyone who clicked

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book Dave Lukas on Your Podcast | Guest One-Sheet</title>
+<meta name="description" content="Dave Lukas has spent 25 years building and selling software companies and hosts The Misfit Entrepreneur. Three Ironman world championships. Topics, questions, bios, and headshots for podcast hosts.">
+<link rel="canonical" href="https://misfitentrepreneur.com/book-dave.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Book Dave Lukas on your podcast">
+<meta property="og:description" content="Topics, questions, bios, and headshots for hosts. Everything you need on one page.">
+<meta property="og:url" content="https://misfitentrepreneur.com/book-dave.html">
+<meta property="og:image" content="https://misfitentrepreneur.com/images/press/book-dave-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  :root{--black:#0F0F0F;--gold:#F0B429;--grey:#6b6b6b;--line:#e6e6e6;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Inter',sans-serif;color:var(--black);background:#fff;line-height:1.55;font-variant-numeric:lining-nums;}
+  .page{max-width:880px;margin:0 auto;}
+  a{color:inherit;}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+
+  header{background:var(--black);color:#fff;display:grid;grid-template-columns:1fr 300px;}
+  .intro{padding:52px 36px 48px 48px;align-self:center;}
+  .intro .who{color:var(--gold);font-size:14px;font-weight:600;}
+  h1{font-family:'Playfair Display',serif;font-size:48px;line-height:1.05;margin:10px 0 16px;text-wrap:balance;}
+  h1 span{color:var(--gold);}
+  .sub{color:#d6d6d6;font-size:16px;margin-bottom:24px;}
+  header img{width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block;}
+  .btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center;}
+  .btn{display:inline-block;background:var(--gold);color:var(--black);text-decoration:none;font-weight:700;font-size:14.5px;padding:13px 24px;}
+  .btn:hover{background:#fff;}
+  .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px #6f6f6f;}
+  .btn.ghost:hover{background:#fff;color:var(--black);}
+
+  .bar{display:grid;grid-template-columns:repeat(5,1fr);background:var(--gold);}
+  .bar div{padding:18px 10px;text-align:center;border-right:1px solid rgba(0,0,0,.12);}
+  .bar div:last-child{border:0;}
+  .bar b{display:block;font-size:23px;font-weight:900;font-family:'Playfair Display',serif;line-height:1.2;}
+  .bar span{font-size:12px;font-weight:600;line-height:1.3;display:block;}
+
+  section{padding:44px 48px 0;}
+  h2{font-family:'Playfair Display',serif;font-size:28px;line-height:1.15;border-bottom:2px solid var(--gold);padding-bottom:10px;margin-bottom:18px;}
+  p{font-size:15.5px;margin-bottom:12px;}
+  .note{color:#4d4d4d;}
+
+  .lanes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px;}
+  .lane{border:1px solid var(--line);padding:24px 24px 20px;display:flex;flex-direction:column;scroll-margin-top:20px;}
+  .lane.pick{border:2px solid var(--gold);background:#fffaf0;grid-column:1/-1;}
+  .lane.wide{grid-column:1/-1;}
+  .race{display:block;width:calc(100% + 48px);max-width:none;height:auto;margin:-24px -24px 20px;}
+  .lane:not(.wide):not(.pick) .race{display:none;}
+  .rules{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px;margin:4px 0 10px;}
+  .lane:not(.wide):not(.pick) .rules{display:none;}
+  .rules p{margin-bottom:8px;}
+  .rules b{display:block;color:var(--black);}
+  .lane .for{font-size:13px;font-weight:600;color:#8a6410;}
+  .lane h3{font-family:'Playfair Display',serif;font-size:22px;line-height:1.2;margin:4px 0 8px;}
+  .lane p{font-size:14.5px;color:#333;}
+  .lane h4{font-size:14px;font-weight:800;margin:4px 0 6px;}
+  .lane ul{list-style:none;}
+  .lane li{font-size:14.5px;padding:9px 0;border-top:1px solid var(--line);}
+  .lane .more{margin:12px 0 0;font-size:14px;}
+  .lane .more a{font-weight:600;text-decoration-color:var(--gold);text-underline-offset:3px;text-decoration-thickness:2px;}
+
+  .also{margin-top:18px;}
+
+  .copybox{background:#faf9f7;border-left:3px solid var(--gold);padding:20px 24px;margin-bottom:16px;}
+  .copybox .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px;}
+  .copybox h3{font-size:15px;font-weight:800;}
+  .copybox p:last-child{margin:0;}
+  .copy{font:600 13px 'Inter',sans-serif;background:#fff;border:1px solid #cfcac0;padding:7px 14px;cursor:pointer;min-width:74px;color:var(--black);}
+  .copy:hover{border-color:var(--black);}
+
+  .work{list-style:none;}
+  .work li{display:grid;grid-template-columns:190px 1fr;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;}
+  .work b{font-weight:800;}
+  .work a{text-decoration-color:var(--gold);text-underline-offset:3px;text-decoration-thickness:2px;}
+
+  .hear{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  .hear a{display:block;border:1px solid var(--line);padding:18px 20px;text-decoration:none;}
+  .hear a:hover{border-color:var(--black);}
+  .hear b{display:block;font-size:15px;margin-bottom:4px;}
+  .hear span{font-size:14px;color:#4d4d4d;}
+
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .shots a{text-decoration:none;font-size:14px;font-weight:600;}
+  .shots img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 20%;display:block;margin-bottom:8px;}
+  .shots a:hover{text-decoration:underline;}
+
+  footer{margin:48px 0 0;background:var(--black);color:#fff;padding:40px 48px;}
+  footer h2{border:0;padding:0;margin-bottom:8px;font-size:30px;}
+  footer p{color:#d0d0d0;max-width:600px;margin-bottom:20px;}
+  footer .links{margin:26px 0 0;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 22px;}
+  footer .links a{color:var(--gold);text-decoration:none;}
+  footer .links a:hover{text-decoration:underline;}
+
+  @media(max-width:760px){
+    header{grid-template-columns:1fr;}
+    header img{height:340px;order:-1;}
+    .intro{padding:32px 24px 36px;}
+    h1{font-size:37px;}
+    section{padding:38px 24px 0;}
+    footer{padding:36px 24px;}
+    .bar{grid-template-columns:repeat(6,1fr);}
+    .bar div{grid-column:span 2;border-right:0;padding:14px 6px;}
+    .bar div:nth-child(n+4){grid-column:span 3;padding-top:2px;}
+    .lanes,.hear,.rules{grid-template-columns:1fr;}
+    .work li{grid-template-columns:1fr;gap:2px;}
+    .shots{grid-template-columns:1fr 1fr;}
+  }
+  @media print{
+    .copy,.btns,.hear,.sec-hear,.sec-shots{display:none;}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .lane,.copybox,.work li{break-inside:avoid;}
+    section{padding-top:26px;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <div class="intro">
+    <div class="who">Dave M. Lukas, founder, advisor, podcast host, and Ironman</div>
+    <h1>Book Dave on <span>your show</span></h1>
+    <p class="sub">He has spent 25 years building and selling software companies, and ten years interviewing people who did it too. He knows what your listeners need, because he has sat in your chair every week since 2016.</p>
+    <div class="btns">
+      <a class="btn" href="mailto:dave@misfitentrepreneur.com?subject=Podcast%20guest%20invite%3A%20%5Bshow%20name%5D&amp;body=Show%20name%20and%20link%3A%0AWho%20listens%3A%0ATopic%20that%20fits%20best%3A%0ARecording%20dates%20or%20booking%20link%3A%0A">Email Dave to book</a>
+      <a class="btn ghost" href="#topics">See the topics</a>
+    </div>
+  </div>
+  <img src="/images/press/dave-lukas-hero.jpg" alt="Dave Lukas standing on a city street in a navy jacket" width="760" height="1078">
+</header>
+
+<div class="bar">
+  <div><b>25 yrs</b><span>building software companies</span></div>
+  <div><b>6x</b><span>Inc. 5000</span></div>
+  <div><b>$100M+</b><span>enterprise value created</span></div>
+  <div><b>490+</b><span>podcast episodes</span></div>
+  <div><b>3x</b><span>Ironman world championships</span></div>
+</div>
+
+<section id="topics">
+  <h2>Pick the topic that fits your audience</h2>
+  <p class="note">Any one of these fills an hour. Use the questions as written or go wherever the conversation goes.</p>
+
+  <div class="lanes" id="lanes">
+    <article class="lane wide" id="ironman" data-angle="ironman">
+      <img class="race" src="/images/press/dave-lukas-ironman.jpg" alt="Dave Lukas holding his finisher medal in front of an Ironman banner" width="1500" height="789">
+      <div class="for">For entrepreneurship, leadership, health, and performance shows</div>
+      <h3>Ironman principles for business</h3>
+      <p>Dave has raced three Ironman world championships while running companies: the full distance in St. George, Utah and Nice, France, and the 70.3 in Taupo, New Zealand. He has ranked in the top 5% worldwide. Ironman is one of his favorite topics, because what gets you to the finish line is what builds a business.</p>
+      <div class="rules">
+        <p><b>Play the long game</b>Pace for the finish, not the first hour. Plan your business in years, not launch weeks.</p>
+        <p><b>You win in your mind</b>At mile 20 of a World Championship run, hurt and dehydrated, he wanted to quit. "Just one more step" got him to the finish.</p>
+        <p><b>Sweat the small details</b>He plans race nutrition almost to the minute. Good prep takes out most of the surprises, in a race or a company.</p>
+        <p><b>Discipline, consistency, persistence</b>Results stack up on the days nobody sees and you don't feel like it.</p>
+      </div>
+      <h4>Ask him</h4>
+      <ul>
+        <li>You wanted to quit at mile 20 of a World Championship. What kept you moving, and where has that shown up in business?</li>
+        <li>What is the business version of going out too fast?</li>
+        <li>How would you plan a company's year the way you plan a race?</li>
+      </ul>
+      <p class="more"><a href="https://consciousmillionaire.com/dave-lukas-4/" target="_blank" rel="noopener">Hear him cover this as a guest on Conscious Millionaire</a></p>
+    </article>
+
+    <article class="lane" id="exit" data-angle="exit">
+      <div class="for">For founders, SaaS, and business owner shows</div>
+      <h3>Build it, protect it, exit it</h3>
+      <p>Growth is only one of the things that decide what a founder walks away with. Dave advises founder-led software and services companies doing $1M to $5M, three at a time, and works on all four: building, protecting, exiting, and what the proceeds do next.</p>
+      <h4>Ask him</h4>
+      <ul>
+        <li>Why do companies stall between $1M and $5M, and why is it rarely the problem the owner thinks it is?</li>
+        <li>What should be in place 12 to 18 months before you try to sell?</li>
+        <li>How much of an exit is decided by structure and taxes before there is ever a buyer?</li>
+      </ul>
+      <p class="more"><a href="https://www.davemlukas.com" target="_blank" rel="noopener">Dave's advisory work</a></p>
+    </article>
+
+    <article class="lane" id="misfit" data-angle="misfit">
+      <div class="for">For entrepreneurship and founder story shows</div>
+      <h3>What 450+ founders taught him</h3>
+      <p>After 450+ interviews, Dave keeps finding the same thing: top performers have a trait they were once told to hide, and they built on it. He calls it the Inner Misfit, and he looks for it in every guest.</p>
+      <h4>Ask him</h4>
+      <ul>
+        <li>What is the trait people are told to fix that turns out to be the asset?</li>
+        <li>After 450+ interviews, what surprised you most about the people at the top?</li>
+        <li>Your first business failed. Why was getting a job the right next move?</li>
+      </ul>
+      <p class="more"><a href="/podcast/">The Misfit Entrepreneur podcast</a></p>
+    </article>
+
+    <article class="lane" id="wealth" data-angle="wealth">
+      <div class="for">For investing, options, and personal finance shows</div>
+      <h3>Run your money like a business</h3>
+      <p>Entrepreneurs are good at making money and often bad at what happens to it next. Dave builds rule-based systems for his own capital and teaches other owners to do the same through 12 Minute Trading, GainStacker, and the Wealth Stacker System.</p>
+      <h4>Ask him</h4>
+      <ul>
+        <li>How do you tell a system with an edge from a story that sounds like one?</li>
+        <li>Why do smart operators throw out their own rules the minute they invest?</li>
+        <li>What does a good "no trade today" rule look like?</li>
+      </ul>
+      <p class="more">Education and process only. He won't give trade picks on air.</p>
+    </article>
+
+    <article class="lane" id="reason" data-angle="reason">
+      <div class="for">For ideas, culture, and personal growth shows</div>
+      <h3>Rage and Reason</h3>
+      <p>Rage is reaction without reflection. Reason is reflection before reaction. Dave's newest book looks at what three waves (the internet, social media, and now AI) have done to our ability to stop and think, and how to get it back.</p>
+      <h4>Ask him</h4>
+      <ul>
+        <li>What did each of the three waves take from us?</li>
+        <li>How do you put a pause between what happens and what you do about it?</li>
+        <li>You say identity is chosen, not assigned. What does that mean for a founder?</li>
+      </ul>
+      <p class="more"><a href="/episodes/ep-481-episode.html">Hear him explain the book</a></p>
+    </article>
+  </div>
+
+  <p class="also"><b>Also happy to cover:</b> building real software with AI as a non-traditional developer, why systems beat willpower, and keeping a weekly show going for ten years. <b>Off the table:</b> partisan politics and TaxPlanIQ's internal numbers.</p>
+</section>
+
+<section>
+  <h2>Intro and bio, ready to use</h2>
+  <div class="copybox">
+    <div class="top"><h3>Read this on air (about 30 seconds)</h3><button class="copy" type="button" data-copy="onair">Copy</button></div>
+    <p id="onair">My guest today has spent 25 years building and selling software companies, and his companies have made the Inc. 5000 six times. Dave Lukas is the CEO of TaxPlanIQ, an advisor to founder-led companies, and the author of Rage and Reason. He has raced three Ironman world championships, and for the last ten years he has hosted The Misfit Entrepreneur, where he's interviewed more than 450 founders and top performers. Dave, welcome to the show.</p>
+  </div>
+  <div class="copybox">
+    <div class="top"><h3>Short bio for show notes</h3><button class="copy" type="button" data-copy="bio">Copy</button></div>
+    <p id="bio">Dave M. Lukas is a serial entrepreneur, advisor, and host of The Misfit Entrepreneur, a top-25 entrepreneurship podcast with 490+ episodes and listeners in more than 100 countries. He is CEO of TaxPlanIQ and the founder of 12 Minute Trading and GainStacker, and he advises founder-led software and services companies on building, protecting, and exiting their businesses. He is the author of The Ten Year Career and Rage and Reason, and has raced three Ironman world championships, two full distance and one 70.3. Learn more at misfitentrepreneur.com and davemlukas.com.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Where the experience comes from</h2>
+  <ul class="work">
+    <li><b>TaxPlanIQ</b><span>CEO. Tax savings software for accountants and advisors. Grew more than tenfold in two years and ranked #50 in financial services on the Inc. 5000.</span></li>
+    <li><b><a href="https://www.davemlukas.com" target="_blank" rel="noopener">Strategic advisory</a></b><span>Works with three founder-led companies at a time, from go-to-market through exit.</span></li>
+    <li><b>Grasp Technologies</b><span>Travel data company he helped build into an Inc. 5000 business operating in more than 50 countries.</span></li>
+    <li><b>Trading and wealth</b><span>Founder of <a href="https://www.12minutetrading.com" target="_blank" rel="noopener">12 Minute Trading</a> and <a href="https://www.gainstackerapp.com" target="_blank" rel="noopener">GainStacker</a>, co-founder of the <a href="https://www.wealthstackersystem.com" target="_blank" rel="noopener">Wealth Stacker System</a>.</span></li>
+    <li><b>Ironman</b><span>World championships in St. George, Utah (full), Nice, France (full), and Taupo, New Zealand (70.3). Ranked in the top 5% of athletes worldwide.</span></li>
+    <li><b>Author</b><span><i>The Ten Year Career</i> and <i>Rage and Reason</i>, plus the free ebook <a href="/code">The Misfit Code</a>.</span></li>
+  </ul>
+</section>
+
+<section class="sec-hear">
+  <h2>Hear him before you book him</h2>
+  <div class="hear">
+    <a href="https://consciousmillionaire.com/dave-lukas-4/" target="_blank" rel="noopener"><b>As a guest: Ironman Principles for Business</b><span>Conscious Millionaire with JV Crum III, episode 2766.</span></a>
+    <a href="https://misfitentrepreneur.libsyn.com/424-ironman-principles-for-ceos-and-entrepreneurs" target="_blank" rel="noopener"><b>Solo: Ironman Principles for CEOs and Entrepreneurs</b><span>Episode 424 of The Misfit Entrepreneur. 13 minutes.</span></a>
+    <a href="/episodes/ep-481-episode.html"><b>Solo: Rage and Reason</b><span>Episode 481. Three lessons from the book for entrepreneurs.</span></a>
+    <a href="/episodes/ep-491-episode.html"><b>Interviewing: Brad Sugars</b><span>Episode 491. Why most founders never break $1M, with the founder of ActionCOACH.</span></a>
+  </div>
+</section>
+
+<section>
+  <h2>What you get when he's on</h2>
+  <p>Dave shares the episode with his own audience: an email list of about 10,000 entrepreneurs, 22,000 followers on Instagram, and his X and LinkedIn. He records in video or audio on whatever platform you use.</p>
+  <p>He also has something free for your listeners: <a href="/code"><b>The Misfit Code</b></a>, 21 uncomfortable truths from 450+ entrepreneurs, at <b>misfitentrepreneur.com/code</b>.</p>
+</section>
+
+<section class="sec-shots">
+  <h2>Photos and artwork</h2>
+  <div class="shots">
+    <a href="/images/press/dave-lukas-headshot-jacket.jpg" download><img src="/images/press/dave-lukas-headshot-jacket.jpg" alt="Dave Lukas in a navy jacket on a city street" loading="lazy">Download headshot, jacket</a>
+    <a href="/images/press/dave-lukas-headshot-casual.jpg" download><img src="/images/press/dave-lukas-headshot-casual.jpg" alt="Dave Lukas in a navy sweater by a window" loading="lazy">Download headshot, casual</a>
+    <a href="/images/podcast-cover.jpg" download><img src="/images/podcast-cover.jpg" alt="The Misfit Entrepreneur podcast cover" loading="lazy" style="object-fit:contain;background:#414142">Download podcast cover</a>
+  </div>
+</section>
+
+<footer>
+  <h2>Want him on your show?</h2>
+  <p>Send your show link, who listens, and the topic that fits. Dave reads these himself.</p>
+  <a class="btn" href="mailto:dave@misfitentrepreneur.com?subject=Podcast%20guest%20invite%3A%20%5Bshow%20name%5D">dave@misfitentrepreneur.com</a>
+  <div class="links">
+    <a href="https://www.davemlukas.com" target="_blank" rel="noopener">davemlukas.com</a>
+    <a href="https://misfitentrepreneur.com">misfitentrepreneur.com</a>
+    <a href="https://www.linkedin.com/in/davelukas/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://x.com/PodcastMisfit" target="_blank" rel="noopener">X</a>
+    <a href="https://www.youtube.com/@misfitentrepreneur" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.instagram.com/misfitentrepreneur/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+</div>
+<script>
+// Pitch links: /book-dave.html?topic=exit (or ironman, misfit, wealth, reason) moves that topic to the top.
+(function(){
+  var t=new URLSearchParams(location.search).get('topic');
+  var el=t&&document.querySelector('.lane[data-angle="'+t.replace(/[^a-z]/g,'')+'"]');
+  if(el){document.querySelector('.lane.wide').classList.remove('wide');el.classList.add('pick');el.parentNode.prepend(el);}
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var n=document.getElementById(b.dataset.copy);
+      function done(m){b.textContent=m;setTimeout(function(){b.textContent='Copy';},1600);}
+      function pick(){var r=document.createRange();r.selectNodeContents(n);var s=getSelection();s.removeAllRanges();s.addRange(r);done('Selected');}
+      if(navigator.clipboard){navigator.clipboard.writeText(n.textContent.trim()).then(function(){done('Copied');},pick);}else{pick();}
+    });
+  });
+})();
+</script>
+</body>
+</html>
