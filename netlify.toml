@@ -60,6 +60,28 @@
   status = 302
   force = true
 
+# ---- Listener downloads --------------------------------------------
+# Short link read on air: misfitentrepreneur.com/top10
+# 302 so it can point at next year's sheet without cached redirects.
+
+[[redirects]]
+  from = "/top10"
+  to = "/Misfit-Top-10-Lessons-2026.pdf"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/Top10"
+  to = "/Misfit-Top-10-Lessons-2026.pdf"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/TOP10"
+  to = "/Misfit-Top-10-Lessons-2026.pdf"
+  status = 302
+  force = true
+
 [[headers]]
   for = "/partner*"
   [headers.values]
